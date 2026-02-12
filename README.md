@@ -1,4 +1,8 @@
-# peon-ping
+# WarCraft 2 Sappers
+
+## We're READY!
+
+A contribution to the peon-ping project. THeir README as follows:
 
 ![macOS](https://img.shields.io/badge/macOS-blue) ![WSL2](https://img.shields.io/badge/WSL2-blue) ![Linux](https://img.shields.io/badge/Linux-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
