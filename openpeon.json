@@ -25,22 +25,22 @@
     },
     "task.complete": {
       "sounds":  [
-        { "file": "beautiful.wav", "label": "Oooh it's beautiful!" }
+        { "file": "its_beautiful.wav", "label": "Oooh it's beautiful!" }
         ]
     },
     "task.error": {
       "sounds": [
-        { "file": "Kaboom.wav", "label": "KABOOOOM!" }
+        { "file": "kaboom.wav", "label": "KABOOOOM!" }
       ]
     },
     "input.required": {
       "sounds": [
-        { "file": "hello.wav", "label": "Hello?" }
+        { "file": "hello_question.wav", "label": "Hello?" }
       ]
     },
     "resource.limit": {
       "sounds": [
-        { "file": "weve_got_explosives.mp3", "label": "We've got explosives!" }
+        { "file": "weve_got_explosives.wav", "label": "We've got explosives!" }
       ]
     },
     "user.spam": {
