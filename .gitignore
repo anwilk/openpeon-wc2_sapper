@@ -1,0 +1,6 @@
+.vercel
+.env
+node_modules/
+video/out/
+firebase-debug.log
+.claude/
