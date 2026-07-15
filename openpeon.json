@@ -1,54 +1,52 @@
 {
-  "cesp_version": "1.0",
+"cesp_version": "1.0",
   "name": "wc2_sappers",
   "display_name": "WC2 Goblin Sappers",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "anwilk",
     "github": "anwilk"
   },
-  "license": "CC-0",
-  "language": "en",
   "categories": {
     "session.start": {
       "sounds": [
-        { "file": "ready.wav", "label": "We're ready." }
+        { "file": "sounds/ready.wav", "label": "We're ready." }
       ]
     },
     "task.acknowledge": {
       "sounds": [
-        { "file": "okay.wav", "label": "Okay." },
-        { "file": "certainly.wav", "label": "Certainly." },
-        { "file": "yes_boss.wav", "label": "Yes, boss." },
-        { "file": "alright.wav", "label": "Alright." }
+        { "file": "sounds/okay.wav", "label": "Okay." },
+        { "file": "sounds/certainly.wav", "label": "Certainly." },
+        { "file": "sounds/yes_boss.wav", "label": "Yes, boss." },
+        { "file": "sounds/alright.wav", "label": "Alright." }
       ]
     },
     "task.complete": {
-      "sounds":  [
-        { "file": "its_beautiful.wav", "label": "Oooh it's beautiful!" }
-        ]
+      "sounds": [
+        { "file": "sounds/its_beautiful.wav", "label": "Oooh it's beautiful!" }
+      ]
     },
     "task.error": {
       "sounds": [
-        { "file": "kaboom.wav", "label": "KABOOOOM!" }
+        { "file": "sounds/kaboom.wav", "label": "KABOOOOM!" }
       ]
     },
     "input.required": {
       "sounds": [
-        { "file": "hello_question.wav", "label": "Hello?" }
+        { "file": "sounds/hello_question.wav", "label": "Hello?" }
       ]
     },
     "resource.limit": {
       "sounds": [
-        { "file": "weve_got_explosives.wav", "label": "We've got explosives!" }
+        { "file": "sounds/weve_got_explosives.wav", "label": "We've got explosives!" }
       ]
     },
     "user.spam": {
       "sounds": [
-        { "file": "what.wav", "label": "What!?" },
-        { "file": "who_is_it.wav", "label": "Who it it?" },
-        { "file": "yes_question.wav", "label": "Yes?" }
-        ]
+        { "file": "sounds/what.wav", "label": "What!?" },
+        { "file": "sounds/who_is_it.wav", "label": "Who it it?" },
+        { "file": "sounds/yes_question.wav", "label": "Yes?" }
+      ]
     }
   }
 }
